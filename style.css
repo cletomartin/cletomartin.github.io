@@ -1,33 +1,20 @@
 /* cleto.es — hoja de estilos común para las dos versiones (es, en).
-   Sin dependencias externas: fuentes del sistema y modo oscuro automático. */
+   Sin dependencias externas: fuentes del sistema y tema oscuro. */
 
 :root {
-  --bg: #f8f7f4;
-  --surface: #ffffff;
-  --fg: #1b1d21;
-  --muted: #5d6169;
-  --line: #e3e1dc;
-  --accent: #1f5fa8;
-  --accent-soft: #e6eef8;
-  --warm: #c2571f;
-  --warm-soft: #f9ebe2;
+  color-scheme: dark;
+  --bg: #0b0d10;
+  --surface: #14171c;
+  --fg: #e6e8eb;
+  --muted: #9aa0aa;
+  --line: #232830;
+  --accent: #78aeff;
+  --accent-soft: #15233a;
+  --warm: #ff9a62;
+  --warm-soft: #231812;
   --mono: ui-monospace, "SFMono-Regular", "DejaVu Sans Mono", "Menlo", "Consolas", monospace;
   --sans: system-ui, -apple-system, "Segoe UI", "Cantarell", "Noto Sans", "DejaVu Sans", sans-serif;
   --radius: 14px;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --bg: #111317;
-    --surface: #181b21;
-    --fg: #e8e9ec;
-    --muted: #a0a5ae;
-    --line: #2a2e36;
-    --accent: #6ea8ff;
-    --accent-soft: #172638;
-    --warm: #ff9a62;
-    --warm-soft: #33221a;
-  }
 }
 
 * { box-sizing: border-box; }
@@ -104,24 +91,56 @@ h1 {
 .links a:hover { border-color: var(--accent); color: var(--accent); }
 .links svg { width: 1em; height: 1em; }
 
-/* Terminal decorativa de la portada */
+/* Ventana de GNOME Terminal (Adwaita oscuro) en la portada */
 .term {
-  background: #15181e;
-  color: #d7dbe2;
-  border-radius: var(--radius);
-  box-shadow: 0 18px 40px -22px rgba(0, 0, 0, 0.45);
-  font: 0.85rem/1.7 var(--mono);
+  background: #1e1e1e;
+  color: #d3d7cf;
+  border-radius: 12px;
+  border: 1px solid #3a3a3a;
+  box-shadow: 0 24px 50px -20px rgba(0, 0, 0, 0.8), 0 0 0 1px rgba(0, 0, 0, 0.5);
+  font: 0.85rem/1.65 var(--mono);
   overflow: hidden;
 }
-.term .bar { display: flex; gap: 6px; padding: 0.7rem 0.9rem; background: #1d2129; }
-.term .bar i { width: 10px; height: 10px; border-radius: 50%; background: #3a404b; }
-.term .bar i:first-child { background: #e0605a; }
-.term .bar i:nth-child(2) { background: #e3b341; }
-.term .bar i:nth-child(3) { background: #5bb974; }
-.term pre { margin: 0; padding: 1rem 1.1rem 1.2rem; white-space: pre-wrap; }
-.term .p { color: #6ea8ff; }
-.term .c { color: #7d8590; }
-.term .o { color: #ffb37a; }
+.term .bar {
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 46px;
+  padding: 0 8px;
+  background: #303030;
+  border-bottom: 1px solid #1a1a1a;
+  font: 700 0.85rem var(--sans);
+  color: #ffffff;
+}
+.term .title { position: absolute; left: 50%; transform: translateX(-50%); white-space: nowrap; }
+.term .left, .term .right { display: flex; align-items: center; gap: 4px; }
+.term .right { justify-content: flex-end; }
+.term .btn {
+  display: grid; place-items: center;
+  width: 30px; height: 30px;
+  border-radius: 7px;
+  color: #ffffff;
+}
+.term .left .btn { background: rgba(255, 255, 255, 0.08); }
+.term .btn svg, .term .win svg { width: 16px; height: 16px; }
+.term .win {
+  display: grid; place-items: center;
+  width: 22px; height: 22px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.1);
+  color: #ffffff;
+}
+.term .win svg { width: 12px; height: 12px; }
+.term pre { margin: 0; padding: 0.9rem 1rem 1.1rem; white-space: pre-wrap; }
+.term .u { color: #8ae234; font-weight: 700; }   /* usuario@máquina, verde Tango */
+.term .d { color: #729fcf; font-weight: 700; }   /* directorio, azul Tango */
+.term .o { color: #fcaf3e; }
+.term .c { color: #888a85; }
+.term .cur {
+  display: inline-block; width: 0.6em; height: 1.15em;
+  vertical-align: -0.2em; background: #d3d7cf;
+}
 
 /* Secciones */
 section { padding: 3rem 0 1rem; border-top: 1px solid var(--line); }

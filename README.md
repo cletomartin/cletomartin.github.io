@@ -1,13 +1,17 @@
 # cleto.es
 
-Web personal en español (`/`) e inglés (`/en/`). HTML y CSS estáticos, sin
-JavaScript ni dependencias externas: no hay nada que compilar.
+Web personal en inglés (`/`, por defecto) y español (`/es/`). HTML y CSS
+estáticos, sin dependencias externas: no hay nada que compilar. Un pequeño
+script lleva a `/es/` a quien tenga el navegador en español, salvo que haya
+elegido idioma con el selector (se guarda en `localStorage`), y otro calcula
+el `uptime` de la terminal de la portada.
 
 | Fichero          | Qué es |
 |------------------|--------|
-| `index.html`     | Versión en español |
-| `en/index.html`  | Versión en inglés; hay que mantenerla a la par que la española |
-| `style.css`      | Estilos comunes, con modo oscuro automático |
+| `index.html`     | Versión en inglés (por defecto) |
+| `es/index.html`  | Versión en español; hay que mantenerla a la par que la inglesa |
+| `en/index.html`  | Redirección a `/` para los enlaces antiguos |
+| `style.css`      | Estilos comunes, tema oscuro |
 | `favicon.svg`    | Icono (prompt de terminal) |
 | `404.html`       | Página de error |
 | `CNAME`          | Dominio para GitHub Pages |
