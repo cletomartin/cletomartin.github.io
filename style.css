@@ -223,3 +223,8 @@ footer {
   .grid.two { grid-template-columns: 1fr; }
   .run svg { width: 3rem; height: 3rem; }
 }
+
+/* Texto corrido de "sobre mí" */
+.prose { max-width: 46rem; }
+.prose p { font-size: 1.08rem; color: var(--fg); }
+.prose p:first-child::first-letter { color: var(--accent); }
