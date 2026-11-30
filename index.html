@@ -1,121 +1,183 @@
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
-"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
-<html xmlns="http://www.w3.org/1999/xhtml" lang="es">
-  <head>
-    <title>Blog - Mi maravilloso blog</title>
-    <meta charset="utf-8" />
-    <link href="http://fonts.googleapis.com/css?family=Arimo:400,700|Inika" rel="stylesheet" type="text/css" />
-    <link rel="stylesheet" type="text/css" href="/theme/bootstrap.css" />
-    <link rel="stylesheet" type="text/css" href="/theme/pastie.css" />
-    <link href="/" type="application/atom+xml" rel="alternate" title="Mi maravilloso blog Atom Feed" />
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cleto Martín</title>
+  <meta name="description" content="Cleto Martín: ingeniero de software especializado en seguridad e infraestructura, desarrollador de Debian, profesor y corredor de montaña.">
+  <link rel="alternate" hreflang="es" href="https://cleto.es/">
+  <link rel="alternate" hreflang="en" href="https://cleto.es/en/">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div class="wrap">
 
+  <header class="top">
+    <a class="home" href="/">cleto<span>.es</span></a>
+    <nav>
+      <span class="sections">
+        <a href="#que-hago">qué hago</a>
+        <a href="#debian">debian</a>
+        <a href="#proyectos">proyectos</a>
+        <a href="#correr">correr</a>
+      </span>
+      <span class="lang" aria-label="Idioma">
+        <strong lang="es">es</strong>
+        <a href="/en/" hreflang="en" lang="en">en</a>
+      </span>
+    </nav>
+  </header>
 
-  </head>
-
-  <body>
-    <div class="container">
-      <div class="row">
-        <div class="span8">
-<div id="content">
-<h1>Blog</h1>
-
-<ul class="unstyled">
-        <li>
-            <div>
-                <div class="header">
-                    <h2>Mi segundo post</h2>
-                </div>
-                <p class="meta"><small><span><a href="/author/cleto-martin/">Cleto Martin</a> - </span><span>Sat 18 April 2020</span> - <span class="tags"><a href="/tag/pruebas/">pruebas</a></span></small></p>
-                <div class="entry-content">
-                    <p>Esta es mi segunda entrada de blog y al final no ha sido la última.</p>
-                </div><!-- /.entry-content -->
-                <div class="row">
-                    <div class="span4">
-                    </div>
-                    <div class="span1 offset3">
-                        <a class="btn btn-small" href="/mi-segundo-post.html" rel="bookmark" title="Permalink to Mi segundo post">Más</a>
-                    </div>
-                </div>
-            </div>
-        </li>
-
-        <li><hr /></li>
-        <li>
-            <div>
-                <div class="header">
-                    <h2>Mi primer post</h2>
-                </div>
-                <p class="meta"><small><span><a href="/author/cleto-martin/">Cleto Martin</a> - </span><span>Sat 11 April 2020</span> - <span class="tags"></span></small></p>
-                <div class="entry-content">
-                    <p>Esta es mi primera entrada de blog y probablemente la última.</p>
-<p>Este texto va en <strong>negrita</strong> y éste va en <em>cursiva</em>.</p>
-<h1>Título nivel 1</h1>
-<p>Esto es una lista de elementos:</p>
-<ul>
-<li>
-<p>Un elemento</p>
-</li>
-<li>
-<p>Otro elemento</p>
-</li>
-</ul>
-<h2>Título nivel 2</h2>
-<p>Una lista de elementos numerada:</p>
-<ol>
-<li>
-<p>Elemento inicial</p>
-</li>
-<li>
-<p>Elemento de en medio</p>
-</li>
-<li>
-<p>Elemento final …</p></li></ol>
-                </div><!-- /.entry-content -->
-                <div class="row">
-                    <div class="span4">
-                    </div>
-                    <div class="span1 offset3">
-                        <a class="btn btn-small" href="/mi-primer-post.html" rel="bookmark" title="Permalink to Mi primer post">Más</a>
-                    </div>
-                </div>
-            </div>
-        </li>
-
-        <li><hr /></li>
-</ul><!-- /#posts-list -->
-
-<div class="pagination pagination-centered">
-    <ul>
-        <li class="active"><a href="#">1</a></li>
-    </ul>
-</div>
-</div><!-- /#content -->
-        </div>
-        <div class="span3 offset1">
-          <div class="well">
-            <ul class="nav nav-list">
-              <li class="nav-header">Blog</li>
-              <li class="active"><a href="">Index</a></li>
-              <li ><a href="/tags/">Tags</a></li>
-              <li ><a href="/archives/">Archivo</a></li>
-              <li class="nav-header">Links</li>
-              <li><a href="https://github.com/cletomartin">Github</a></li>
-              <li><a href="https://qbitacademy.es">qbit Academy</a></li>
-            </ul>
-          </div><!-- /#menu -->
-        </div>
+  <main>
+    <div class="hero">
+      <div>
+        <p class="prompt" aria-hidden="true"><b>cleto@cleto.es</b>:~$ whoami<span class="cursor"></span></p>
+        <h1>Cleto Martín</h1>
+        <p class="tagline">Ingeniero de software. Me dedico a la seguridad y a la infraestructura, me encanta programar y, cuando no estoy delante del teclado, salgo a correr por el monte.</p>
+        <ul class="links">
+          <li><a href="https://github.com/cletomartin"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0a8 8 0 0 0-2.53 15.59c.4.07.55-.17.55-.38v-1.33c-2.23.48-2.7-1.07-2.7-1.07-.36-.92-.89-1.17-.89-1.17-.73-.5.06-.49.06-.49.8.06 1.23.83 1.23.83.72 1.22 1.88.87 2.33.66.07-.52.28-.87.5-1.07-1.78-.2-3.65-.89-3.65-3.95 0-.87.31-1.59.83-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.28.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48v2.2c0 .21.15.46.55.38A8 8 0 0 0 8 0Z"/></svg>cletomartin</a></li>
+          <li><a href="https://nm.debian.org/person/cleto/">debian</a></li>
+          <li><a href="https://marball.org">marball.org</a></li>
+          <li><a href="https://utmb.world/es/runner/6963688.cleto.martinangelina">utmb</a></li>
+          <li><a href="https://www.linkedin.com/in/cleto/">linkedin</a></li>
+        </ul>
       </div>
+      <div class="term" aria-hidden="true">
+        <div class="bar"><i></i><i></i><i></i></div>
+<pre><span class="p">$</span> cat ~/.plan
+<span class="o">seguridad</span>, infraestructura y
+sistemas distribuidos
+<span class="o">software libre</span>, siempre
+enseñar lo que sé
+<span class="o">trail running</span>
 
-      <hr />
-
-      <div class="row">
-        <div class="span12">
-          <div id="about">
-          </div><!-- /#about -->
-        </div><!-- /#contentinfo -->
+<span class="p">$</span> uptime
+<span class="c"># programando desde 2001</span></pre>
       </div>
     </div>
 
+    <section id="que-hago">
+      <p class="kicker">// qué hago</p>
+      <h2>Software para que los sistemas sean seguros y no se caigan</h2>
+      <p class="lead">Llevo más de quince años escribiendo software y cuidando sistemas en producción, en empresas grandes y en equipos pequeños. Lo que más me gusta es automatizar lo aburrido y entender cómo funcionan las cosas por dentro.</p>
+      <ul class="grid two">
+        <li class="card">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 4.5 3.4 8 8 9 4.6-1 8-4.5 8-9V6l-8-3Z"/><path d="m9 12 2 2 4-4"/></svg></div>
+          <h3>Seguridad</h3>
+          <p>Herramientas y procesos para que los equipos de desarrollo trabajen de forma segura sin que les cueste, auditorías y cumplimiento normativo.</p>
+        </li>
+        <li class="card">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="7" rx="2"/><rect x="3" y="13" width="18" height="7" rx="2"/><path d="M7 7.5h.01M7 16.5h.01"/></svg></div>
+          <h3>Infraestructura</h3>
+          <p>Sistemas en la nube y en servidores propios: despliegues, monitorización y mucha automatización para que todo funcione solo.</p>
+        </li>
+        <li class="card">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="5" cy="12" r="2.5"/><circle cx="19" cy="5" r="2.5"/><circle cx="19" cy="19" r="2.5"/><path d="M7.3 11 16.7 6M7.3 13l9.4 5"/></svg></div>
+          <h3>Sistemas distribuidos</h3>
+          <p>Middleware, redes y protocolos: desde pequeños dispositivos empotrados hasta servicios en la nube.</p>
+        </li>
+        <li class="card">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9 12 4l10 5-10 5L2 9Z"/><path d="M6 11v5c3 2 9 2 12 0v-5"/></svg></div>
+          <h3>Docencia</h3>
+          <p>He dado clase de redes y seguridad en la universidad y me gusta explicar lo que sé, ya sea en un aula o en una charla.</p>
+        </li>
+      </ul>
+    </section>
 
-  </body>
+    <section id="debian">
+      <p class="kicker">// debian</p>
+      <h2>Más de una década empaquetando software libre</h2>
+      <p class="lead">Empecé a mantener paquetes en 2009 y fui <a href="https://nm.debian.org/person/cleto/">Desarrollador oficial de Debian</a> de 2012 a 2021; ahora soy emérito. Estos son los paquetes que mantuve:</p>
+      <ul class="pkgs">
+        <li><a href="https://tracker.debian.org/pkg/zeroc-ice">zeroc-ice <small>2010–2014</small></a></li>
+        <li><a href="https://tracker.debian.org/pkg/atheist">atheist <small>2009–2012</small></a></li>
+        <li><a href="https://tracker.debian.org/pkg/linthesia">linthesia <small>2009–2014</small></a></li>
+        <li><a href="https://tracker.debian.org/pkg/asunder">asunder <small>2011–2014</small></a></li>
+        <li><a href="https://tracker.debian.org/pkg/gftp">gftp <small>2011–2012</small></a></li>
+      </ul>
+      <ul class="grid three">
+        <li class="card">
+          <h3>ZeroC Ice</h3>
+          <p>Un middleware enorme y multilenguaje que hubo que parchear y adaptar a fondo para que encajara en Debian.</p>
+        </li>
+        <li class="card">
+          <h3>Paquetes difíciles</h3>
+          <p>También he empaquetado software comercial y sin código fuente, que obliga a depurar binarios para que cumplan la política de Debian.</p>
+        </li>
+        <li class="card">
+          <h3>Difundirlo</h3>
+          <p>Charlas sobre empaquetado, <em>install parties</em> y GNESIS, una distribución basada en Debian para los estudiantes de Informática.</p>
+        </li>
+      </ul>
+    </section>
+
+    <section id="proyectos">
+      <p class="kicker">// proyectos</p>
+      <h2>Cosas que se pueden ver</h2>
+      <p class="lead">Software libre, publicaciones y algún proyecto familiar.</p>
+      <ul class="grid three">
+        <li><a class="card" href="https://github.com/ComplianceAsCode/auditree-framework">
+          <h3>Auditree</h3>
+          <p>Framework de <em>compliance as code</em> para recoger y comprobar evidencias de cumplimiento. Soy uno de sus autores; IBM lo publicó como software libre en 2020.</p>
+          <span class="tag">Python · seguridad</span>
+        </a></li>
+        <li><a class="card" href="https://github.com/cletomartin/accli">
+          <h3>accli</h3>
+          <p>Contabilidad desde la línea de comandos para pequeñas empresas y proyectos personales, con los datos en YAML.</p>
+          <span class="tag">Python · GPLv3</span>
+        </a></li>
+        <li><a class="card" href="https://tracker.debian.org/pkg/atheist">
+          <h3>Atheist</h3>
+          <p>Framework de pruebas en Python. Fui desarrollador del núcleo y escribí extensiones para pruebas en C++ y paquetes Debian.</p>
+          <span class="tag">Python · pruebas</span>
+        </a></li>
+        <li class="card">
+          <h3>IcePick</h3>
+          <p>Compilador de objetos distribuidos para microcontroladores. Mi proyecto fin de carrera, premiado en varios concursos.</p>
+          <span class="tag">C++ · Python · Bison</span>
+        </li>
+        <li class="card">
+          <h3>Desarrollo de Videojuegos</h3>
+          <p>Coautor, con David Vallejo, del volumen 1, <em>Arquitectura del Motor</em> (2015), libro de la serie <em>Desarrollo de Videojuegos: Un Enfoque Práctico</em>.</p>
+          <span class="tag">libro · 2015</span>
+        </li>
+        <li><a class="card" href="https://doi.org/10.1109/TCE.2011.5955174">
+          <h3>Smart grids reconfigurables</h3>
+          <p>Artículo en IEEE Transactions on Consumer Electronics (2011), además de siete comunicaciones en congresos sobre middleware y redes de sensores.</p>
+          <span class="tag">investigación · 2010–2011</span>
+        </a></li>
+        <li><a class="card" href="https://marball.org/lucas-bros/">
+          <h3>Lucas Bros.</h3>
+          <p>Un juego de plataformas al estilo de los clásicos, hecho en familia y publicado en marball.org.</p>
+          <span class="tag">juego · familia</span>
+        </a></li>
+        <li class="card">
+          <h3>Jornadas de Software Libre</h3>
+          <p>Organicé las primeras jornadas de software libre de la UCLM en 2011, con Richard Stallman como ponente.</p>
+          <span class="tag">comunidad · 2011</span>
+        </li>
+      </ul>
+    </section>
+
+    <section id="correr">
+      <p class="kicker">// fuera del teclado</p>
+      <h2>Correr</h2>
+      <div class="run">
+        <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 52 22 24l10 14 8-10 20 24"/><circle cx="46" cy="14" r="5"/></svg>
+        <div>
+          <p>Me gustan las distancias largas y, siempre que puedo, la montaña. Mis carreras y mi índice están en <a href="https://utmb.world/es/runner/6963688.cleto.martinangelina">UTMB</a>.</p>
+          <p>Lo que hacemos en familia está en <a href="https://marball.org">marball.org</a>.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span>© Cleto Martín</span>
+    <a href="/en/" hreflang="en" lang="en">Read this page in English</a>
+  </footer>
+
+</div>
+</body>
 </html>
