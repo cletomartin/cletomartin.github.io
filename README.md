@@ -14,6 +14,8 @@ el `uptime` de la terminal de la portada.
 | `style.css`      | Estilos comunes, tema oscuro |
 | `favicon.svg`    | Icono (prompt de terminal) |
 | `404.html`       | Página de error |
+| `cleto.asc`      | Clave GPG pública (solo con la identidad de cleto@cleto.es) |
+| `.well-known/`   | `security.txt` y el directorio de claves WKD (`gpg --locate-keys cleto@cleto.es`) |
 | `CNAME`          | Dominio para GitHub Pages |
 
 Para verla en local:
@@ -23,3 +25,16 @@ Para verla en local:
 Para publicarla en GitHub Pages: subir el repo, activar Pages sobre la rama
 `main` y apuntar el DNS de `cleto.es` a GitHub (registros A a
 185.199.108.153–185.199.111.153, o ALIAS/ANAME a `cletomartin.github.io`).
+
+Si cambia la clave GPG, hay que regenerar `cleto.asc` y el fichero de
+`.well-known/openpgpkey/hu/`:
+
+    gpg --armor --export-options export-minimal \
+        --export-filter 'keep-uid=mbox = cleto@cleto.es' \
+        --export 1FC9AF77380C91A8545F4CE24933DAB400EF5DFB > cleto.asc
+    gpg --export-options export-minimal \
+        --export-filter 'keep-uid=mbox = cleto@cleto.es' \
+        --export 1FC9AF77380C91A8545F4CE24933DAB400EF5DFB \
+        > .well-known/openpgpkey/hu/8itsawde7gwyt1tobazbrr5kboc8ojgt
+
+`security.txt` caduca el 1 de diciembre de 2027: hay que renovar la fecha.
